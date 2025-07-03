@@ -1,0 +1,25 @@
+.expenditure-container {
+  padding: 30px;
+  background-color: #f9f9f9;
+}
+
+.expenditure-form input {
+  margin: 8px;
+  padding: 8px;
+  width: 250px;
+}
+
+.history-table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.history-table th, .history-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.history-table th {
+  background-color: #dcdcdc;
+}

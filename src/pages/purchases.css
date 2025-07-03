@@ -1,0 +1,28 @@
+/* src/pages/Purchases.css */
+.purchases-container {
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #ffffff;
+}
+
+.purchases-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.purchases-table th, .purchases-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.purchases-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.purchases-table tr:hover {
+  background-color: #f1f1f1;
+}

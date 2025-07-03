@@ -1,0 +1,29 @@
+/* src/pages/Home.css */
+.home-container {
+  padding: 40px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.home-links {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-btn {
+  background-color: #004080;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #0066cc;
+}
