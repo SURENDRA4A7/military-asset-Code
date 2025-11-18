@@ -1,4 +1,8 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+git init
+git config user.name "Your Name"
+git config user.email "you@example.com"
+git add .
+git commit -m "Initial commit"# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
 /node_modules
@@ -21,3 +25,22 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# build
+/build
+/dist
+
+# env
+.env
+.env.local
+.env.*.local
+
+# vscode
+.vscode/
+
+# misc
+.DS_Store
