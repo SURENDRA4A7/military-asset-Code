@@ -5,15 +5,11 @@ import Login from "./components/Login";
 import Dashboard from "./components/Dashboard";
 import AssetForm from "./components/AssetForm";
 import Transfer from './pages/Transfer';
-import AssignAsset from './pages/AssignAsset';
-// ✅ Correct Imports
+import AssignAsset from './pages/AssignAsset'
 import Expenditure from './pages/Expenditure';   // This is the React component
-             // This is just styling, no variable assigned
-
-
-
-
-
+import GunGallery from "./pages/GunPage";
+// ...existing code...
+             
 function App() {
   return (
     <Router>
@@ -25,7 +21,9 @@ function App() {
         <Route path="/purchases" element={<Purchases />} />
         <Route path="/transfers" element={<Transfer />} />
        <Route path="/AssignAsset" element={<AssignAsset />} />
-       <Route path="/Expenditure" element={<Expenditure />} />   
+       <Route path="/Expenditure" element={<Expenditure />} />  
+       
+<Route path="/guns" element={<GunGallery />} /> 
       </Routes>
     </Router>
   );

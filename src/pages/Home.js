@@ -15,6 +15,9 @@ const Home = () => {
         <Link to="/transfers" className="home-btn">🛒 View Transfer</Link>
         <Link to="/AssignAsset" className="home-btn">➕ AssignAsset</Link>
         <Link to="/Expenditure" className="home-btn">➕ Expenditure</Link>
+        <Link to="/guns" className="home-btn">Gun Gallery</Link>
+
+
 
 
       </div>

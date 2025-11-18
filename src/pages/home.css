@@ -1,29 +1,59 @@
-/* src/pages/Home.css */
 .home-container {
-  padding: 40px;
-  text-align: center;
-  font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
+  min-height: 100vh;
+  background: 
+    linear-gradient(120deg, rgba(227,234,252,0.5) 0%, rgba(248,249,250,0.85) 100%),
+    url("../assets/arm.jpg") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+}
+
+.home-container h1 {
+  font-size: 2.7rem;
+  color: #1a237e;
+  margin-bottom: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-family: 'Montserrat', 'Roboto', 'Segoe UI', Arial, sans-serif;
+}
+
+.home-container p {
+  font-size: 1.25rem;
+  color: #263238;
+  margin-bottom: 30px;
+  font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
 }
 
 .home-links {
-  margin-top: 30px;
   display: flex;
-  justify-content: center;
-  gap: 20px;
   flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
 }
 
 .home-btn {
-  background-color: #004080;
-  color: white;
+  background: #1565c0;
+  color: #fff;
   text-decoration: none;
-  padding: 12px 20px;
+  padding: 16px 32px;
   border-radius: 8px;
-  font-weight: bold;
-  transition: background-color 0.3s ease;
+  font-size: 1.15rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, transform 0.2s;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
 }
 
-.home-btn:hover {
-  background-color: #0066cc;
+.home-btn:hover, .home-btn:focus {
+  background: #0d47a1;
+  color: #ffeb3b;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
 }
